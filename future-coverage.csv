@@ -1,0 +1,133 @@
+﻿state,feed,network,first_planned_service,last_planned_service,active_days,source
+AK,225,Anchorage People Mover,2026-12-28,2027-03-31,90,https://files.mobilitydatabase.org/mdb-225/latest.zip
+AK,294,Capital Transit,2026-12-28,2027-03-31,93,https://files.mobilitydatabase.org/mdb-294/latest.zip
+AL,2081,Huntsville Shuttle,2026-12-28,2027-03-31,79,https://files.mobilitydatabase.org/mdb-2081/latest.zip
+AL,338,Montgomery Transit,2026-12-28,2026-12-31,4,https://files.mobilitydatabase.org/mdb-338/latest.zip
+AR,ntd-60086,City of Fort Smith,2026-12-28,2027-01-09,12,https://files.mobilitydatabase.org/ntd-60086/latest.zip
+AR,tld-4470,Ozark Regional Transit,2026-12-28,2027-03-31,80,https://files.mobilitydatabase.org/tld-4470/latest.zip
+AZ,147,Valley Metro (VM),2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-147/latest.zip
+AZ,1979,Mountain Line Transit,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-1979/latest.zip
+CA,15,Orange County Transportation Authority (OCTA),2026-12-28,2027-02-13,48,https://files.mobilitydatabase.org/mdb-15/latest.zip
+CA,28,Los Angeles County Department of Public Works (the LINK and shuttles),2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-28/latest.zip
+CA,29,Los Angeles · Metro Bus,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-29/latest.zip
+CA,30,Los Angeles · Metro Rail,2026-12-28,2027-01-09,13,https://files.mobilitydatabase.org/mdb-30/latest.zip
+CA,54,Caltrain,2026-12-28,2027-01-31,35,https://files.mobilitydatabase.org/mdb-54/latest.zip
+CA,57,Santa Clara Valley Transportation Authority (VTA),2026-12-28,2027-01-10,14,https://files.mobilitydatabase.org/mdb-57/latest.zip
+CA,96,Metrolink,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-96/latest.zip
+CA,mdb-11,Amtrak · California sample,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-11/latest.zip
+CA,mdb-1198,Long Beach Transit (LBT),2026-12-28,2027-02-06,41,https://files.mobilitydatabase.org/mdb-1198/latest.zip
+CA,mdb-1210,Los Angeles Department of Transportation (LADOT - DASH - Commuter Express) · Bus,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-1210/latest.zip
+CA,mdb-37,Big Blue Bus,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-37/latest.zip
+CA,mdb-67,Golden Gate Transit,2026-12-28,2027-01-09,13,https://files.mobilitydatabase.org/mdb-67/latest.zip
+CA,mdb-82,Unitrans,2026-12-28,2027-03-21,82,https://files.mobilitydatabase.org/mdb-82/latest.zip
+CA,mdb-90,Fresno Area Express (FAX),2026-12-28,2027-01-10,14,https://files.mobilitydatabase.org/mdb-90/latest.zip
+CO,178,Regional Transportation District (RTD),2026-12-28,2027-03-27,90,https://files.mobilitydatabase.org/mdb-178/latest.zip
+CO,309,City of Fountain Transit,2026-12-28,2027-03-31,77,https://files.mobilitydatabase.org/mdb-309/latest.zip
+CT,2840,Connecticut Transit · Hartford Line - Rail,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-2840/latest.zip
+CT,530,Greater Bridgeport Transit,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-530/latest.zip
+CT,553,Connecticut Transit,2026-12-28,2027-01-09,13,https://files.mobilitydatabase.org/mdb-553/latest.zip
+DC,1846,Washington · Metrobus,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-1846/latest.zip
+DC,1847,Washington · Metrorail,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-1847/latest.zip
+DE,1235,Delaware Transit Corporation (DART First State),2026-12-28,2027-03-31,93,https://files.mobilitydatabase.org/mdb-1235/latest.zip
+DE,503,Southeastern Pennsylvania Transportation Authority (SEPTA) · Rail,2026-12-28,2027-02-20,55,https://files.mobilitydatabase.org/mdb-503/latest.zip
+FL,325,Hillsborough Area Regional Transit (HART),2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-325/latest.zip
+FL,331,Miami-Dade Transit,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-331/latest.zip
+FL,347,Central Florida Regional Transit Authority (LYNX),2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-347/latest.zip
+GA,2241,Gwinnett County Transit,2026-12-28,2027-02-27,53,https://files.mobilitydatabase.org/mdb-2241/latest.zip
+GA,3193,CobbLinc,2026-12-28,2027-03-27,90,https://files.mobilitydatabase.org/mdb-3193/latest.zip
+GA,368,Metropolitan Atlanta Rapid Transit Authority (MARTA),,,0,https://files.mobilitydatabase.org/mdb-368/latest.zip
+GA,marta,Atlanta · MARTA,2026-12-28,2027-03-31,94,https://itsmarta.com/google_transit_feed/google_transit.zip
+HI,2350,TheBus,2026-12-28,2027-03-06,69,https://files.mobilitydatabase.org/mdb-2350/latest.zip
+IA,193,Des Moines Area Regional Transit Authority (DART),2026-12-28,2027-02-21,55,https://files.mobilitydatabase.org/mdb-193/latest.zip
+IA,559,Iowa City Transit System,2026-12-28,2027-03-31,80,https://files.mobilitydatabase.org/mdb-559/latest.zip
+ID,142,Valley Regional Transit,2026-12-28,2027-03-31,80,https://files.mobilitydatabase.org/mdb-142/latest.zip
+ID,ntd-404,Silver Express Shuttle,2026-12-28,2027-03-31,67,https://files.mobilitydatabase.org/ntd-404/latest.zip
+IL,2854,Metra,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-2854/latest.zip
+IL,389,Chicago · CTA,2026-12-28,2027-02-28,63,https://files.mobilitydatabase.org/mdb-389/latest.zip
+IN,2066,Bloomington Transit,2026-12-30,2027-03-31,91,https://files.mobilitydatabase.org/mdb-2066/latest.zip
+IN,2266,Citilink,2026-12-28,2027-01-30,29,https://files.mobilitydatabase.org/mdb-2266/latest.zip
+IN,391,CityBus of Greater Lafayette Indiana (CityBus),2026-12-28,2027-01-09,11,https://files.mobilitydatabase.org/mdb-391/latest.zip
+KS,mdb-2063,KU on Wheels & Lawrence Transit System,2026-12-28,2027-03-31,81,https://files.mobilitydatabase.org/mdb-2063/latest.zip
+KS,mdb-2303,Johnson County Transit,2026-12-28,2027-01-15,14,https://files.mobilitydatabase.org/mdb-2303/latest.zip
+KS,tld-395,Wichita Transit,2026-12-28,2027-03-31,78,https://files.mobilitydatabase.org/tld-395/latest.zip
+KY,2067,Lextran,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-2067/latest.zip
+KY,2068,Transit Authority of Northern Kentucky (TANK),2026-12-28,2027-03-19,82,https://files.mobilitydatabase.org/mdb-2068/latest.zip
+LA,2065,Capital Area Transit System (CATS),2026-12-28,2026-12-31,4,https://files.mobilitydatabase.org/mdb-2065/latest.zip
+LA,ntd-60032,New Orleans Regional Transit Authority (NORTA),2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/ntd-60032/latest.zip
+MA,lamp,Boston · MBTA subway history,,,0,https://performancedata.mbta.com/lamp/subway-on-time-performance-v1/index.csv
+MA,mbta,Boston · MBTA schedule,2026-12-28,2027-03-31,94,https://cdn.mbta.com/MBTA_GTFS.zip
+MD,466,Maryland Transit Administration · Local Bus,2026-12-28,2027-02-06,41,https://files.mobilitydatabase.org/mdb-466/latest.zip
+MD,469,Maryland Transit Administration · Light Rail,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-469/latest.zip
+MD,470,Maryland Transit Administration Metro Subway · Metro SubwayLink,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-470/latest.zip
+MD,mdb-488,Montgomery County Department of Transportation (Ride On),2026-12-28,2027-01-09,13,https://files.mobilitydatabase.org/mdb-488/latest.zip
+ME,2642,Greater Portland Metro Bus,2026-12-28,2027-01-25,28,https://files.mobilitydatabase.org/mdb-2642/latest.zip
+ME,tld-7824,Bangor Community Connector,2026-12-28,2027-03-31,68,https://files.mobilitydatabase.org/tld-7824/latest.zip
+MI,2281,Detroit People Mover,2026-12-28,2027-03-31,93,https://files.mobilitydatabase.org/mdb-2281/latest.zip
+MI,400,The Rapid,2026-12-28,2027-01-10,13,https://files.mobilitydatabase.org/mdb-400/latest.zip
+MI,414,Metro Detroit · SMART,2026-12-28,2027-01-03,7,https://files.mobilitydatabase.org/mdb-414/latest.zip
+MI,415,Ann Arbor · TheRide,2026-12-28,2027-01-23,26,https://files.mobilitydatabase.org/mdb-415/latest.zip
+MI,464,Detroit · DDOT,2026-12-28,2027-02-07,42,https://files.mobilitydatabase.org/mdb-464/latest.zip
+MN,205,Metro Transit,2026-12-28,2027-02-12,47,https://files.mobilitydatabase.org/mdb-205/latest.zip
+MN,301,Duluth Transit,2026-12-28,2027-03-27,90,https://files.mobilitydatabase.org/mdb-301/latest.zip
+MO,190,Metro St. Louis,2026-12-28,2027-03-14,77,https://files.mobilitydatabase.org/mdb-190/latest.zip
+MS,2652,City of Jackson (JTRAN),2026-12-28,2027-03-31,81,https://files.mobilitydatabase.org/mdb-2652/latest.zip
+MS,3525,Coast Transit Authority,2026-12-28,2026-12-31,4,https://files.mobilitydatabase.org/mdb-3525/latest.zip
+MT,292,Mountain Line,2026-12-28,2027-02-15,50,https://files.mobilitydatabase.org/mdb-292/latest.zip
+MT,tld-5893,Billings Metropolitan Transit,2026-12-28,2027-03-31,81,https://files.mobilitydatabase.org/tld-5893/latest.zip
+NC,2074,Capital Area Transit (GoRaleigh),2026-12-28,2027-01-31,35,https://files.mobilitydatabase.org/mdb-2074/latest.zip
+NC,2265,Charlotte Area Transit System (CATS),2026-12-28,2027-01-31,35,https://files.mobilitydatabase.org/mdb-2265/latest.zip
+NC,mdb-2245,North Carolina State University (NCSU),2027-01-02,2027-03-31,88,https://files.mobilitydatabase.org/mdb-2245/latest.zip
+ND,2199,Cities Area Transit,2026-12-28,2027-03-31,81,https://files.mobilitydatabase.org/mdb-2199/latest.zip
+ND,ntd-80003,City of Fargo,2026-12-28,2027-03-31,81,https://files.mobilitydatabase.org/ntd-80003/latest.zip
+ND,tld-6095,Bis-Man Transit,2026-12-28,2027-03-31,81,https://files.mobilitydatabase.org/tld-6095/latest.zip
+NE,2261,Omaha Metro,2026-12-28,2027-03-13,75,https://files.mobilitydatabase.org/mdb-2261/latest.zip
+NE,2269,StarTran,2026-12-28,2027-03-31,80,https://files.mobilitydatabase.org/mdb-2269/latest.zip
+NH,3432,Manchester Transit Authority,2026-12-28,2027-03-31,81,https://files.mobilitydatabase.org/mdb-3432/latest.zip
+NH,631,Advance Transit,2026-12-28,2027-03-31,81,https://files.mobilitydatabase.org/mdb-631/latest.zip
+NJ,508,New Jersey Transit (NJ Transit) · Bus,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-508/latest.zip
+NJ,509,New Jersey Transit (NJ Transit) · Rail,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-509/latest.zip
+NM,166,ABQ RIDE,2026-12-28,2027-03-31,93,https://files.mobilitydatabase.org/mdb-166/latest.zip
+NM,2075,RoadRUNNER Transit,2026-12-28,2027-03-31,81,https://files.mobilitydatabase.org/mdb-2075/latest.zip
+NV,120,Regional Transportation Commission (RTC),2026-12-28,2027-01-01,5,https://files.mobilitydatabase.org/mdb-120/latest.zip
+NV,2351,Regional Transportation Commission of Southern Nevada (RTC),2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-2351/latest.zip
+NY,507,Metropolitan Transit Authority (MTA) · Long Island Rail Road,2026-12-28,2027-02-28,63,https://files.mobilitydatabase.org/mdb-507/latest.zip
+NY,510,Metropolitan Transit Authority (MTA) · NYC Bus Company,2026-12-28,2027-01-02,6,https://files.mobilitydatabase.org/mdb-510/latest.zip
+NY,516,New York City · Subway,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-516/latest.zip
+NY,533,Rochester-Genesee Regional Transportation Authority (RGRTA),2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-533/latest.zip
+OH,404,Central Ohio Transit Authority (COTA),2026-12-28,2027-01-03,7,https://files.mobilitydatabase.org/mdb-404/latest.zip
+OH,406,Greater Cleveland Regional Transit Authority,2026-12-28,2027-03-13,76,https://files.mobilitydatabase.org/mdb-406/latest.zip
+OH,mdb-2071,Akron Metro Regional Transit Authority (METRO),2026-12-28,2027-01-16,19,https://files.mobilitydatabase.org/mdb-2071/latest.zip
+OK,2062,Embark,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-2062/latest.zip
+OR,247,"TriMet, Portland Streetcar",2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-247/latest.zip
+OR,tld-170,Cascades East Transit,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/tld-170/latest.zip
+PA,409,Port Authority of Allegheny County,2026-12-28,2027-02-20,55,https://files.mobilitydatabase.org/mdb-409/latest.zip
+PA,502,Southeastern Pennsylvania Transportation Authority (SEPTA) · Bus,2026-12-28,2027-02-20,55,https://files.mobilitydatabase.org/mdb-502/latest.zip
+RI,624,Rhode Island Public Transit Authority,2026-12-28,2027-01-14,18,https://files.mobilitydatabase.org/mdb-624/latest.zip
+SC,2209,The Comet,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-2209/latest.zip
+SC,352,Charleston Area Regional Transportation Authority (CARTA),2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-352/latest.zip
+SD,sam,Sioux Falls · SAM,2026-12-28,2027-03-31,80,https://s3.amazonaws.com/etatransit.gtfs/siouxareametro.etaspot.net/gtfs.zip
+TN,360,Nashville MTA WeGo Public Transit,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-360/latest.zip
+TN,3711,Memphis Area Transit Authority,2026-12-28,2027-01-17,21,https://files.mobilitydatabase.org/mdb-3711/latest.zip
+TN,mdb-3512,Knoxville Area Transit (KAT),2026-12-28,2027-03-31,93,https://files.mobilitydatabase.org/mdb-3512/latest.zip
+TX,150,Capital Metro,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-150/latest.zip
+TX,152,Dallas · DART,2026-12-28,2027-01-31,35,https://files.mobilitydatabase.org/mdb-152/latest.zip
+TX,2060,METRO Houston,2026-12-28,2027-02-13,48,https://files.mobilitydatabase.org/mdb-2060/latest.zip
+TX,mdb-885,Fort Worth Transit Authority,2026-12-28,2027-01-30,34,https://files.mobilitydatabase.org/mdb-885/latest.zip
+UT,170,Utah Transit Authority (UTA),2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-170/latest.zip
+VA,3518,GRTC (Greater Richmond Transit Company),2026-12-28,2027-01-23,27,https://files.mobilitydatabase.org/mdb-3518/latest.zip
+VA,473,Hampton Roads Transit (HRT),2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-473/latest.zip
+VA,mdb-482,Alexandria Transit Company (DASH),2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-482/latest.zip
+VA,mdb-483,Fairfax Connector,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-483/latest.zip
+VT,450,Vermont Translines,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-450/latest.zip
+VT,539,Green Mountain Community Network (GMCN),2026-12-28,2027-02-01,29,https://files.mobilitydatabase.org/mdb-539/latest.zip
+WA,1330,Seattle · King County Metro,2026-12-28,2027-03-31,92,https://files.mobilitydatabase.org/mdb-1330/latest.zip
+WA,267,"Sound Transit, Metro Transit, City of Seattle - King County Metro",2026-12-28,2027-03-31,92,https://files.mobilitydatabase.org/mdb-267/latest.zip
+WA,290,Spokane Transit Authority (STA),2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-290/latest.zip
+WA,mdb-258,C-TRAN · Clark County Public Transportation Benefit Area,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/mdb-258/latest.zip
+WA,mdb-265,Pierce Transit,2026-12-28,2027-03-27,90,https://files.mobilitydatabase.org/mdb-265/latest.zip
+WA,ntd-294,City of Pullman,2026-12-28,2027-03-31,81,https://files.mobilitydatabase.org/ntd-294/latest.zip
+WI,394,Metro Transit - City of Madison,2026-12-28,2027-03-06,69,https://files.mobilitydatabase.org/mdb-394/latest.zip
+WI,397,GO Transit,2026-12-28,2027-03-01,54,https://files.mobilitydatabase.org/mdb-397/latest.zip
+WV,407,Mountain Line Transit Authority,2026-12-28,2026-12-31,4,https://files.mobilitydatabase.org/mdb-407/latest.zip
+WY,ntd-80121,Wind River Transportation Authority,2026-12-28,2027-03-31,94,https://files.mobilitydatabase.org/ntd-80121/latest.zip
+WY,ntd-80188,Southern Teton Area Rapid Transit (START Bus),2026-12-28,2027-01-25,29,https://files.mobilitydatabase.org/ntd-80188/latest.zip

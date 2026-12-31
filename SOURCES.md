@@ -1,0 +1,39 @@
+# Data provenance and build notes
+
+The ZIP ships computed local datasets. No raw-data download is needed to run the app. The source collection cutoff is Dec 27, 2026 in U.S. Eastern time. Future service dates come from the calendars published in these archives. Explicit online checks use whatever version the publisher currently serves. Feeds can change independently of their service dates. The supplied coverage.csv links to each feed and available publisher terms. Verify each publisher's redistribution conditions before a public release. No agency endorsement is implied.
+
+- [MBTA LAMP](https://performancedata.mbta.com/) supplies the daily subway on-time performance files. The app uses 87 daily partitions from October through December 26. [MBTA GTFS](https://cdn.mbta.com/MBTA_GTFS.zip) supplies station metadata and a separate schedule.
+- [Mobility Database](https://files.mobilitydatabase.org/feeds_v2.csv) supplies publisher metadata and most GTFS URLs. Sioux Falls uses the [Transitland-listed feed](https://www.transit.land/feeds/f-9zep-siouxareametro~sd~us) from ETA Transit. A separate [MARTA](https://itsmarta.com/google_transit_feed/google_transit.zip) feed covers later dates than the archive.
+- [USDA SNAP retailer locations](https://www.arcgis.com/home/item.html?id=8b260f9a10b0459aa441ad8588c2251c) supply workplace coordinates. The directory is a live publication. Pin data may include duplicates or inaccurate location information.
+- [Census LODES](https://lehd.ces.census.gov/data/) LODES8 RAC S000 JT01 primary-job counts use column C000 and the block crosswalk's latitude and longitude. No individual household data is included.
+- [Census TIGER/Line](https://www2.census.gov/geo/tiger/TIGER2025/) County, Roads and Areawater layers are clipped to local areas. Essex County NJ roads used the 2024 fallback. [PublicaMundi](https://github.com/PublicaMundi/MappingAPI/blob/master/data/geojson/us-states.json) supplies simplified state outlines for navigation. The app strips density values. [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) supply the default interactive street tiles. The browser uses the [standard tile service](https://operations.osmfoundation.org/policies/tiles/) with attribution and normal browser caching. No online tiles are archived in the ZIP. Review the usage policy before deploying to a wider audience.
+- Data available from U.S. Geological Survey, [The National Map](https://www.usgs.gov/programs/national-geospatial-program/national-map). USGSImageryOnly supplies aerial imagery including USDA material. USGSTopo supplies terrain and labels. These layers have varying vintages. All online basemaps are independent of the Dec 27, 2026 timetable snapshot.
+- [Natural Earth](https://www.naturalearthdata.com/) 1:10 million roads, rivers, lakes, land and populated places supply simplified offline geography. Supplementary town labels use approximate median positions of USDA listings grouped by city and state. These labels are for orientation. They do not set rider locations or affect accessibility calculations.
+- Leaflet 1.9.4 and Inter are bundled under the license notices in the web folder. The application does not require an API key or an external AI service.
+
+## Optional online services
+
+[U.S. Census Geocoder](https://geocoding.geo.census.gov/geocoder/) uses the one-line street address endpoint with benchmark 4. Addresses are approximate. [Photon](https://github.com/komoot/photon) uses OpenStreetMap for place names. Search results are filtered by state. The Google Maps link opens a single selected point. Maps do not supply the route calculations. Public services can rate limit requests or be unavailable. Use the local data or pin placement as a fallback. Review provider usage terms and arrange suitable capacity before hosting publicly.
+
+## Optional developer rebuild
+
+Work on a separate copy in a directory named ShiftReachAI. The raw sources are stored in a sibling directory named raw. The bundled build scripts are intended for Linux with Python 3.12. A source rebuild requires several GB of disk, network access, curl, GDAL including ogr2ogr, and the Python packages in scripts/requirements-build.txt. The core app and tests have no such dependencies. Sources marked latest are mutable. Archive the downloaded files for a reproducible future refresh. A later download may no longer cover the snapshot period.
+
+1. Use scripts/download.py to fetch the inputs listed in scripts/sources.txt. Existing raw files are reused. Web assets are already included.
+2. Start with empty data/net, data/places, data/workers, data/maps and data/overview directories in this build copy. Keep data/states.txt. Run scripts/places.py, scripts/compile_gtfs.py and scripts/history.py. The GTFS compiler skips existing processed files. For fresh base data, rebuild the extensions in the next step too.
+3. With empty data/plans and data/stops directories, run scripts/build_plans.py and scripts/stop_index.py using the same raw archives as the base data. Each extension verifies the compressed base file digest to protect the trip indices. Run scripts/catalog.py to create the menu and starter pin profiles. Run the command below from the project root to simplify county boundaries.
+4. Run scripts/maps.py, scripts/overview.py and scripts/regional_map.py. These fetch county extracts or reuse local copies. Finally run engine.py, tests/coverage.py, tests/check_plans.py and the tests described in README.md.
+
+```bash
+ogr2ogr -f GeoJSON -simplify .001 -select GEOID -lco COORDINATE_PRECISION=4 ../raw/counties.json "/vsizip/$(cd ../raw && pwd)/counties.zip"
+```
+
+The data files use gzip-compressed JSON. Each timetable contains a first date, stop coordinates with labels and ordered route patterns. Each trip row starts with a service-date bitmask followed by arrival and departure seconds at each stop. A negative value disables boarding or alighting. Optional imported networks are independent of the original catalog build.
+
+## Additional reference layers in v1.3
+
+- [2020 Census mean centers](https://www.census.gov/geographies/reference-files/time-series/geo/centers-population.html) supply 83,848 populated tract centers in the states and D.C. Run `python3 scripts/population.py` to rebuild. Historical residents are a proxy for potential reach.
+- [2025 Census Gazetteer](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html), [USGS Domestic Names](https://www.usgs.gov/us-board-on-geographic-names/download-gnis-data) and [NCES IPEDS](https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip) provide 32,058 named places, 33,642 ZIP area centroids, 137,225 other populated localities and 5,857 campuses. Some records overlap. Run `python3 scripts/build_finder.py` after building the county extract. ZIP centers are assigned to one state using county geometry. A ZIP can cross state lines.
+- Online suggestions are opt-out and may send partial queries after a pause. Photon and Census are best-effort public services. This app is for light single-user local testing. For higher volume, configure a suitable Photon-compatible endpoint via SHIFTREACH_PHOTON_URL or turn online suggestions off. Do not send private addresses to outside services without permission.
+- `data/fares.json` contains hand-selected examples keyed by network ID. Each source is either the GTFS archive linked by the catalog or the linked price reference. These include agency pages, published rate sheets and a Wyoming 211 listing. The examples are not historical fare reconstructions. Route-dependent prices and pilot periods require review. New feed downloads do not update this file.
+- GTFS service dates and observed trips retain the original collection cutoff. Auxiliary directories and published fare references have their own vintages and can change at the indicated links.

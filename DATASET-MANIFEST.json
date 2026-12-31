@@ -1,0 +1,1262 @@
+[
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "coverage.csv",
+    "bytes": 18678,
+    "sha256": "b7f7987d2bfd7836c392f31701e1548b72e471a1dc1b5bf9fa123aa29b61e7f1"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/catalog.json",
+    "bytes": 54694,
+    "sha256": "a99e3495e755f332c2c19451c144b03cbc0cd2c3ac6a02cd115a6efe580aa4c9"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/fares.json",
+    "bytes": 16314,
+    "sha256": "90d76202d3cccd2d22aa11a239fd07a0e883cecfb9af71e4f61064c266f7d9ed"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/AK.gz",
+    "bytes": 21920,
+    "sha256": "cad514b2a7d92c3b7b6d183cff45062507db6c9152520ee550fbb302db7a4d9b"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/AL.gz",
+    "bytes": 125945,
+    "sha256": "15bd9d62105c58a2b63f43ac693cddb57e10ad954150ce07422d988cfc8c15e0"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/AR.gz",
+    "bytes": 83046,
+    "sha256": "21b49321d36e56b7c5e28b62edd0cf40a4d3d471e2805c716de92042b30f132d"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/AZ.gz",
+    "bytes": 48559,
+    "sha256": "9b34130bd9bf3f70d27c9c79c928a27f8eb30f76fb6c78c0e9c06a0573a59e73"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/CA.gz",
+    "bytes": 173953,
+    "sha256": "0b6690b62200c954ef334e4331a8ff60313b0c699a518c1deb6b2155664910e3"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/CO.gz",
+    "bytes": 47234,
+    "sha256": "f4dda89a4da631cb8082d904c97ea3936dc8f737dfe5c191ece67dc76dd8095e"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/CT.gz",
+    "bytes": 26861,
+    "sha256": "a882277888d12929bc26767988a5f0f3e25e304defa195243d8118cdcbce6f32"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/DC.gz",
+    "bytes": 4744,
+    "sha256": "a57a295712a50603932dbc52630188604bf57325cb221cc3686bd52cce8e706b"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/DE.gz",
+    "bytes": 31023,
+    "sha256": "adc1fc845f454f907c50e9a641fb53e87b0890fdb7760f214ac636694a1bfdda"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/FL.gz",
+    "bytes": 151597,
+    "sha256": "934771a3c709fcf1e03b5f441d80da612d2cb9b5129faa44cad3cb269c656a67"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/GA.gz",
+    "bytes": 145459,
+    "sha256": "6d0db7f9473dd62a212d6706f16d7eab0c6da835671660dd2531a405e520ed4d"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/HI.gz",
+    "bytes": 13592,
+    "sha256": "7963f23cea2432e386bc08e2f43da587403ebb370d12f28a0897642672addcf6"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/IA.gz",
+    "bytes": 59097,
+    "sha256": "cb5d43bfcca2703600fff005d77a38779f0a49e64016f588ddacbb5eb4fd00f8"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/ID.gz",
+    "bytes": 31065,
+    "sha256": "edb5333d7b970ab984dfbf0f32abda8234b938a7662f05dba2d2ab22c461e57e"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/IL.gz",
+    "bytes": 119784,
+    "sha256": "028806e29518e97e0185893ec7522e948cf8fe94945587ad28d79e4db0463d80"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/IN.gz",
+    "bytes": 84734,
+    "sha256": "726779b4838dd19444ecb58a2473e5dd1d1fdeb0cfb09fdaf12dc9e5519ea717"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/KS.gz",
+    "bytes": 46328,
+    "sha256": "1568ec793cc256c340aea385a5b713a0de1eaf6b20aecdf73ac0e27097c41659"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/KY.gz",
+    "bytes": 104987,
+    "sha256": "b35b7dd221c10b2b7ecf8dee0f9ffcbc5bbc8cb99a8eaa12624ab3a009416c22"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/LA.gz",
+    "bytes": 85326,
+    "sha256": "7f9f1405cd5480d5172358e8c510fa08acbc80d9244dd8499c07867a5cce5cea"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/MA.gz",
+    "bytes": 55322,
+    "sha256": "e53dc0c3ae0cac07b0e492091da2e31a17d1cd6d61aa2f93b04907964875f85c"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/MD.gz",
+    "bytes": 163344,
+    "sha256": "baa209081b9a2815452e95b4f401e8e14cd73a2176326d5b31a184b766b05da2"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/ME.gz",
+    "bytes": 49153,
+    "sha256": "85be9238c3799447013034894576ac52759863a5c760025deb0a789e557e1cc2"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/MI.gz",
+    "bytes": 80384,
+    "sha256": "481e7251b2ba82cb53c770e03f9ad379ca91ef15421c39677b989542584e8577"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/MN.gz",
+    "bytes": 61492,
+    "sha256": "dfb5fccf84688502a3a1db71175555ca1ba0c184e20b507a187b41a304e1796a"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/MO.gz",
+    "bytes": 105129,
+    "sha256": "288947d0b58cae1c9a1917a9212fcee43e42b88c4256f8536bf597c68291e1b1"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/MS.gz",
+    "bytes": 69811,
+    "sha256": "e7a2f5f21c7da7e7e36f369eb83ee40a454905159156d21785b7291790d05a2f"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/MT.gz",
+    "bytes": 37441,
+    "sha256": "9801d805565afd469163a07dd7466feef449cb3268af5fe5e58d3696ebf7b11d"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/NC.gz",
+    "bytes": 144778,
+    "sha256": "69a975eb4c47efca355d74062160459dd00a57259c57794b7a64666a9d2cae4b"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/ND.gz",
+    "bytes": 25020,
+    "sha256": "62fe04b4a7755c3034902adb36e38c7833ecc6f137bb8c34b04cba26c63eb271"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/NE.gz",
+    "bytes": 31496,
+    "sha256": "c8b8a2ff9433209694d56668b0deccfd282cbc5f608c5a31fc3a3bc669ef3fc7"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/NH.gz",
+    "bytes": 23989,
+    "sha256": "e0515185ba1d33a60fce9277a25c09d9fe1b5d26e1195cf882ad724dd48c38e6"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/NJ.gz",
+    "bytes": 63428,
+    "sha256": "2233317a650f8adc432504e91dec1e9204f2110a38130cb345ec5f26a9ee60c5"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/NM.gz",
+    "bytes": 38140,
+    "sha256": "400642889ddd414c8b49f16f2247c2d2a6a33cd1bad6c1d48fcce61032aab3ba"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/NV.gz",
+    "bytes": 18096,
+    "sha256": "213a7840788c01f8615f59b0f21b0f831e50c3e8ad588c0c76badcaf431fd817"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/NY.gz",
+    "bytes": 172611,
+    "sha256": "0157f284ffefc4ea9faa071cfd857d62ddad4cb82cc2bbef46b4830baf432d4d"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/OH.gz",
+    "bytes": 150499,
+    "sha256": "cb3e9f0ab204ce6805404f4498999491988be889b0d1a3a65fafd31379a43569"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/OK.gz",
+    "bytes": 51581,
+    "sha256": "7de0e8ba1a20073b7ddf0048411f7ea56e296872517e951cb4dbf278df0e85bb"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/OR.gz",
+    "bytes": 36902,
+    "sha256": "560b1b1812839b799867f313c0c296d8e8ba599d106ae83e314951d70056c790"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/PA.gz",
+    "bytes": 233926,
+    "sha256": "500dd47c0e82bf2c48606a7af0239df583f668b943e752991abcdce5c9099379"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/RI.gz",
+    "bytes": 9520,
+    "sha256": "c62162530fbd3fb36854ef26455c0cb92340dc9781664db01b9e0a3648f37bea"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/SC.gz",
+    "bytes": 98967,
+    "sha256": "7d561dbef8fab4d6eb8aca2102f1c9b0b6199d9f087f09ff5384568400836936"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/SD.gz",
+    "bytes": 26874,
+    "sha256": "bd6854dd5c3e47e59b406e4ca652e2a0a221252b5e03ef4f14143fc89ffd077c"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/TN.gz",
+    "bytes": 137337,
+    "sha256": "c55554292131291b36ac56042e2e3146b02cc8cf9f2a2e8a79aa0bbc289ff8b7"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/TX.gz",
+    "bytes": 226364,
+    "sha256": "a1be3aa90f51e811d15ea4890d4c7ba17a5a704c9ea6a7379546b4d3674b75f1"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/UT.gz",
+    "bytes": 67959,
+    "sha256": "fa6ec1af0d2730832c6d79ed7612f3776632180fef2977ae4c82a6bd04ea57d8"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/VA.gz",
+    "bytes": 185267,
+    "sha256": "47db07bd796ba0c264e77769129c5dd15121e7e35df51d397551329851f2f865"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/VT.gz",
+    "bytes": 22117,
+    "sha256": "ab6772160f0b9828fea42d72390f25fc9d02105a792c004d87d2cb7b6ef9f226"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/WA.gz",
+    "bytes": 65661,
+    "sha256": "f8a18d3945dd252eff96bbb3f4325e204d96d01c6bc30e85b2dc474cb28ef7a5"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/WI.gz",
+    "bytes": 63165,
+    "sha256": "e92940fca98654bc796b3dffae152d46f3c26285fa5475099f8b29ae885c1829"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/WV.gz",
+    "bytes": 87969,
+    "sha256": "d8209e335a4b1413fa7eb53df917c765b090f17a5c2db5ffdd8bbff320d23c74"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/finder/WY.gz",
+    "bytes": 15024,
+    "sha256": "c85f8be01f6296f157b3587c9ff4b6fb75dc2619cb0d312ba4ba9aa0bff6f0e2"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/AK.gz",
+    "bytes": 15873,
+    "sha256": "34bc8db1bf2a6187d8fd668327ce272ba77db818a65af2f6457308c82f29da8b"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/AL.gz",
+    "bytes": 135663,
+    "sha256": "cd44be5098ab54f4deafd63add388c1825db2a09deaf1e2a11c57050e43913e2"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/AR.gz",
+    "bytes": 66325,
+    "sha256": "5fa3743af71b224a4d89f8410b05589309ab964ed773c7a162ffc6c361204210"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/AZ.gz",
+    "bytes": 122311,
+    "sha256": "86fbd2aea0e0bf2235002152efdfa03c59f75d65b74d76184229c517f9a45d1e"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/CA.gz",
+    "bytes": 922932,
+    "sha256": "755042c777dc4bf89a06fc263f66d140230fb920ca6fa22eebcec4dd2c3d4043"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/CO.gz",
+    "bytes": 83574,
+    "sha256": "038f4b626196fcd06ea1bb1aec3aa108fbad8513f7ef292fd3899d14ccab1c70"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/CT.gz",
+    "bytes": 59101,
+    "sha256": "14fa6c63f5d7e965d23167db5c02280f42557eda774338e0dbeaa6ac10dcd5ac"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/DC.gz",
+    "bytes": 10048,
+    "sha256": "5079a49a870b98e42bbe612ad1ed9a1c224f3515f5b6a22d003873ac6a8a8d8f"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/DE.gz",
+    "bytes": 18972,
+    "sha256": "ba5a4df83d84416195abd7abe026db56757a8aeb65e85eec0bc098057b493e82"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/FL.gz",
+    "bytes": 410008,
+    "sha256": "1a7f79adf522ca7e53db71758d318349e7396de2ebbd9139d41c263ea52a65fd"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/GA.gz",
+    "bytes": 261425,
+    "sha256": "131860dfd59ea76be4d08f1ff9bc1301ec5bf358c88e6a90349635ff2712325b"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/HI.gz",
+    "bytes": 22857,
+    "sha256": "303a536a7df87c0a783f92c9acdfa30f66d8dfc252d3df4426769d63fe670b49"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/IA.gz",
+    "bytes": 79254,
+    "sha256": "253c9e07f081bdb6e0a8b212fdeaed025d8dff4bd2d1c97fa548e99980735da8"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/ID.gz",
+    "bytes": 28309,
+    "sha256": "e6ebda2953b357ffc733a9fb879742635db74d3ac22c644f6cc31bb0adc149d2"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/IL.gz",
+    "bytes": 262791,
+    "sha256": "e6d75ce8dbcc2092dea22f49b743aac87666bcacacd147c045fad41001e49c73"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/IN.gz",
+    "bytes": 147384,
+    "sha256": "86215963958993d8554aceed65b886f5f1cdb6c1286da73e4ad83f85a240494f"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/KS.gz",
+    "bytes": 54359,
+    "sha256": "203b900015d2aa20013986b40af21614c65fc3a88a5a37487689e5547622996c"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/KY.gz",
+    "bytes": 126106,
+    "sha256": "1f06b686a384321f07f2d1a0c0d5b079cf01bb810630b57c5421983b016d0825"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/LA.gz",
+    "bytes": 110354,
+    "sha256": "75637f751852b68c0c4be876df22a992bf2e2163583f1c01ecb19865eaa05a6f"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/MA.gz",
+    "bytes": 140249,
+    "sha256": "9a161f8bea5f7d119e8382d6233beb281a9d48afb98d04893283b2a09581f652"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/MD.gz",
+    "bytes": 104016,
+    "sha256": "a0b3ff625eaeda9cfb5e9496e1c5688e30e9afff01912fd5dcbfb3e1620695a7"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/ME.gz",
+    "bytes": 36441,
+    "sha256": "677448d882c6b2d1d5b8c3ef4e3a7085bef12b7c553c628fcde763a0c07a83cf"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/MI.gz",
+    "bytes": 277416,
+    "sha256": "a7979d63f3be8b797e86d9077b2191cde07da5f05c4192149d46805fa047876e"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/MN.gz",
+    "bytes": 104437,
+    "sha256": "82b28d2fce85a13d9042fe45010cf055db733da93c496265e46459578a0acb50"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/MO.gz",
+    "bytes": 139108,
+    "sha256": "baf642f81bad867cc7b7bb43be9a9a87bfea30348713e9214714e74560e03ae5"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/MS.gz",
+    "bytes": 78844,
+    "sha256": "d02b6aa7c60429dfbeb660dd3b00da7c7db68fbf65a6b92e7949307b2ef6e744"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/MT.gz",
+    "bytes": 21238,
+    "sha256": "cca577a5d51074985273c49af004d193d54dfb820adc4f753266afecf96c0aa0"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/NC.gz",
+    "bytes": 258317,
+    "sha256": "d75bdc49e1342d831dc21815b03d6648b22995ebf5f48d7ab920e9a7daae4750"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/ND.gz",
+    "bytes": 14839,
+    "sha256": "744e198590985d4f7a5abb6509cf9631b6c4ea63ec972b681ca06ba5ea010d98"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/NE.gz",
+    "bytes": 37209,
+    "sha256": "37b2ebe654eba53af00e56e0f08cc362dffddee88b78d2787243152ed362f9d1"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/NH.gz",
+    "bytes": 25834,
+    "sha256": "c025b417118f197518f356eaa35d8f925ce08a285736de667a5b98f8798a08f2"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/NJ.gz",
+    "bytes": 149629,
+    "sha256": "0ec3c9d8a07a23cefa6d142c16b968bfd315476991e1a1c2099a3f66bec04056"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/NM.gz",
+    "bytes": 42855,
+    "sha256": "e940d69f0985dda77635d0be43773b8cb0e6a02df17f2a208022b229f89e3654"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/NV.gz",
+    "bytes": 48374,
+    "sha256": "c920744ddb9f0e2106103acf88014c975ec336e5813249d5a809c83c84d56fc1"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/NY.gz",
+    "bytes": 480365,
+    "sha256": "24c5990580fa8ecc1aca30b711bb3f7f8d8a6c208ecd90f88a2ca2f418588f48"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/OH.gz",
+    "bytes": 273944,
+    "sha256": "c75c61fb6ebf764bbc3e37d98a83e0d61f3697c6a7de4d936c4b05e6b5f97f96"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/OK.gz",
+    "bytes": 101316,
+    "sha256": "82f5cea30e492fdab9fd1ebac45a6fa4fdfaaf98fe27f6eca015af78309893ce"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/OR.gz",
+    "bytes": 91374,
+    "sha256": "20d9a4a30890104da5ecb6e70417be9b9535f59125636c545539badcecc4ac71"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/PA.gz",
+    "bytes": 286341,
+    "sha256": "34fabe2fbab3753ac8edd8d9dc8f0e1168ed1a927c518c759b223eec6c2c6998"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/RI.gz",
+    "bytes": 21428,
+    "sha256": "22fc142a7b16a085a90525acabe7aea80c86f75557b827719e7fbe0d2c583fb1"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/SC.gz",
+    "bytes": 135033,
+    "sha256": "566b0579c80d8d520f60da611b99ef6dae0b465910c6d9e4b7660084d464c5fd"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/SD.gz",
+    "bytes": 21019,
+    "sha256": "deb547d7514cf009adcfaa02242458a01c7e9ff10c16e7fdba097a103edac5a9"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/TN.gz",
+    "bytes": 176632,
+    "sha256": "7c5b0c55ea20288263aa4df2e80c9b7444de5baea35a4ab850f2353549b3f0d5"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/TX.gz",
+    "bytes": 609819,
+    "sha256": "70c8c470dc795995467a344486f94c9a5b9957e7bc7df867a0f1c5dd9fc64542"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/UT.gz",
+    "bytes": 39219,
+    "sha256": "34de6bf49f7670675c0330bb77768fb9f827ce8c98faee32a9d159f85ae29707"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/VA.gz",
+    "bytes": 174902,
+    "sha256": "fdbf2d343bf6c6cd32ebbfb916a2b7f61dca91043ea31e97bea9d65d96cf8018"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/VT.gz",
+    "bytes": 17457,
+    "sha256": "ed16281171bf4c9e98ecdf006f42f9f844651b8e2269ecf5f5a8d1d81b778875"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/WA.gz",
+    "bytes": 137226,
+    "sha256": "9025bb8ea005ad50e68d0cebfcd7beacac0c29d99e467fdd16db34d188a57d4c"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/WI.gz",
+    "bytes": 121943,
+    "sha256": "cd26bf0d39541d716af80865a91b7471f0e738e774c6535fcd7855454cc9461f"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/WV.gz",
+    "bytes": 55759,
+    "sha256": "ff22ea9a0016fb3167d630dd5be353a509d50275950b33c16865a06ee85ee973"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/places/WY.gz",
+    "bytes": 10234,
+    "sha256": "76fe9cac2e4b6ffdb3fbd38d629ff9f678d6801872889a2e99f45858fc754954"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/plan_index.json",
+    "bytes": 8611,
+    "sha256": "687ecaa323c808173ab5278a46f59b69c0e512f3bd6f37a3cacbe7d8370db57f"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/AK.gz",
+    "bytes": 2140,
+    "sha256": "b9acceb0d8a814149e9da89901826fbbb65b66c4d52eefb45ee18b724bfc7aa1"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/AL.gz",
+    "bytes": 16235,
+    "sha256": "f77d8ccbed7faad542a4acb808254ae075f39bb6c662f41c79e6c19ce4da303a"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/AR.gz",
+    "bytes": 9475,
+    "sha256": "acc45977dbf9ac09ba969a0935da98386ec71f54ee11cd97decc972979a82547"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/AZ.gz",
+    "bytes": 19141,
+    "sha256": "eb61b65f037065cfbc677f31efa5f3ab67cf2721d8f284e8a4be4c0d9fb0e5bb"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/CA.gz",
+    "bytes": 96425,
+    "sha256": "03afb5f671349915c69914109db0f7cadfb85b4375188a89f1e2d5e1860a3dec"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/CO.gz",
+    "bytes": 15861,
+    "sha256": "8b900ee3c281f083126b22e01e065aa26c737e14eea2581dadaa993db7b21b84"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/CT.gz",
+    "bytes": 9535,
+    "sha256": "e700aaf78e2018dc3aea9457e4bffe48a680beb3dcc39d0b0f4824da98525793"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/DC.gz",
+    "bytes": 2107,
+    "sha256": "c375186567ed557b9d8835af6c2c04acb29fff0ca1f47914476cce443600c977"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/DE.gz",
+    "bytes": 2803,
+    "sha256": "f050d3fc64e2bd2453d7aef78a44e4d56128f1184d2a06e0a96b09b0c070e612"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/FL.gz",
+    "bytes": 55046,
+    "sha256": "e2ebe18c2ad440cc351ed2eab620c5535bf952676599e98b7d88955ef6307110"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/GA.gz",
+    "bytes": 30752,
+    "sha256": "906d8eb772ad5d26f924e01c15a4841255d4c0be65973ba2f60ea385478595d6"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/HI.gz",
+    "bytes": 4697,
+    "sha256": "5572f3d3315e1b41b63f62fb50d9925ab7722630ae27463385d4a8f67addf4fa"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/IA.gz",
+    "bytes": 10256,
+    "sha256": "59d718afc7c2d5eeb4406ed0987e7a42161982cfe72bc2f92592275dd022128f"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/ID.gz",
+    "bytes": 5178,
+    "sha256": "31bd9b08b105fbeacc62eee346be655b829bee91fa83f2e6fae5d644137e74fa"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/IL.gz",
+    "bytes": 35078,
+    "sha256": "1d8d3ddee85b68188273961d5900a833aeb02a44f96dbd644b70a71fb310180a"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/IN.gz",
+    "bytes": 18859,
+    "sha256": "530db471a4849bb8ad2897a43b6d8907428349737566ff5826af0481bf157f88"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/KS.gz",
+    "bytes": 9311,
+    "sha256": "d6df4014374754c61d1a33fd2b49731776e361306eb4d5c6795f3bbeac44ab4e"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/KY.gz",
+    "bytes": 14835,
+    "sha256": "39fd755dccdb7ca90ff71aae405dfa950a2eb35f4037369af5a36e9b77bb09f6"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/LA.gz",
+    "bytes": 15326,
+    "sha256": "66eaede0424cd8f67d4b04b1296f4a4305fb9eb806f76c51bbadeeb2bfb3eb0b"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/MA.gz",
+    "bytes": 17352,
+    "sha256": "f5a588cca92a907569b777bb49aab5ca46f962870a61b90cf1f32a696f93fbd5"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/MD.gz",
+    "bytes": 15880,
+    "sha256": "bb2c2ced824ef5c26627b8b734aa57bef6825f0ead839680df0b1af01649d146"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/ME.gz",
+    "bytes": 4597,
+    "sha256": "efc6af757030a45b7259d1e3c80628542583bf5eae00dc0be0f1663d6f924136"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/MI.gz",
+    "bytes": 32046,
+    "sha256": "c2a067cf1bd4020a1632bf8f2c3512205aa4c308e3a0e419d8c7c847a3ef0fcc"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/MN.gz",
+    "bytes": 16907,
+    "sha256": "4c1ec70e5a901a19d083ef6ee1bc7c3b0d98f1a56faa80df02ac3a7c9871356f"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/MO.gz",
+    "bytes": 18578,
+    "sha256": "cb87a7bbfdd039f30ba6cf15c2b6c792c61fe627973707ba3c17f3041d360f77"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/MS.gz",
+    "bytes": 9947,
+    "sha256": "ced2c7fe039ae3b424f165d7f6f47cdda33e507d5a9566670aa171f802a0a744"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/MT.gz",
+    "bytes": 3760,
+    "sha256": "4e4ba24859032603fdd4cbc4a18bc71010db96cf86aa5a95482426b0cb68929e"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/NC.gz",
+    "bytes": 29657,
+    "sha256": "d15a7984f16e86b6d64ac1a20f7ce65c5f56fd17cb5be0703fac7cac4c824a2a"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/ND.gz",
+    "bytes": 2693,
+    "sha256": "8b448c44ae6229f860149020f8f092cce50b20477194cdbb2dd68071c4affbb3"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/NE.gz",
+    "bytes": 6264,
+    "sha256": "6f5654398368fedfd31f5052227619012791d52b82cc50506c531b5345396946"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/NH.gz",
+    "bytes": 3891,
+    "sha256": "75d0339b0df5b3081a8f10fc20e0fdb7f86e7a6c4047f3c2f699bc83afd472e4"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/NJ.gz",
+    "bytes": 23292,
+    "sha256": "d2f44effeec4786d231fc967297223e0987bbad4d110c2481cd1980d3e999a19"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/NM.gz",
+    "bytes": 6831,
+    "sha256": "d5e5cdf9ab0623de11c034d14f37ca8eb96e48819190ed653421d8adc977d000"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/NV.gz",
+    "bytes": 8313,
+    "sha256": "00e606f462058ef0e19343845aab2e7db137aaf6851140a00688582b7d1b7b87"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/NY.gz",
+    "bytes": 56684,
+    "sha256": "4c8dff1cf00ea11be947cfa39c49b27d8c7671fc7ace41f78261786311b90479"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/OH.gz",
+    "bytes": 34647,
+    "sha256": "2f6f4408392d9707719ebdd71e152b78dc0953ecde0bf8bf4fed477988c385b9"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/OK.gz",
+    "bytes": 13505,
+    "sha256": "4da922412c34ab3ddbed0d45cfbf5d3e7d910d5e3c7d0c7cb39d49fcd97f07a5"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/OR.gz",
+    "bytes": 11123,
+    "sha256": "963d44603a93548315826faf91537639aa3e5af1946a47ac0cc55ef065673d6a"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/PA.gz",
+    "bytes": 37428,
+    "sha256": "e86792eee44f8beda222efec7650d757d893b9fa3c94fd6f29693c82ed80babf"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/RI.gz",
+    "bytes": 2661,
+    "sha256": "2377be76dd998ad66f06956aeaa1e449022471ab249c112c62be87c4243f9152"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/SC.gz",
+    "bytes": 14885,
+    "sha256": "8141ed9d2b4d0efd1400a92aff453c537b16957922f8e6964e376d0e67e40e64"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/SD.gz",
+    "bytes": 2843,
+    "sha256": "48711799f6790446dfdb0018e0b8b3b298e7ce282f0f362d95b2bcf36dea01b9"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/TN.gz",
+    "bytes": 19110,
+    "sha256": "d1e79f4c6877fbeab7687971f770bb375e1eee1c28c4f1a6afd34bf0af306337"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/TX.gz",
+    "bytes": 75018,
+    "sha256": "d68be63ddebd5e5e873555721bbca69102176cb925ec56a6fb51a79ac8bf669e"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/UT.gz",
+    "bytes": 7847,
+    "sha256": "401619ee7cc46628b6903276dd9e1bb69a8d7337dc3eb59044fe0406d10adac6"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/VA.gz",
+    "bytes": 24175,
+    "sha256": "3fe854dcb434f576ea06b3b0e6c8a341055e2082d01d0af61a29edcae95ede55"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/VT.gz",
+    "bytes": 2199,
+    "sha256": "b79dbcb60c6ba35f1ade31131d2a8238dfa2264f687c8b36758b80209fd3512b"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/WA.gz",
+    "bytes": 19530,
+    "sha256": "ca012191617051c4bcdddb0e05e7c5ee27c925181dd1618d0d0bf49c961c1e68"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/WI.gz",
+    "bytes": 17213,
+    "sha256": "19af51c2c48c37375322975a2899eaed21df96dba192410d485149497e4eea8c"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/WV.gz",
+    "bytes": 6256,
+    "sha256": "82f8e74a7c4b18989d96d44378b946710bce36dfb73cbfed8d135a2486746029"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/population/WY.gz",
+    "bytes": 1868,
+    "sha256": "351d4e1f77682bde510550fa4152175986b53621b3dab98a69631ba7fe54de66"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/states.txt",
+    "bytes": 153,
+    "sha256": "eb05a9aaa72452f0c0812b5d58abaaaa7de51340a5c7b1c9daba538c1120fbfc"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/AK.gz",
+    "bytes": 10137,
+    "sha256": "22aac984f1696fb55f5b7de2048dea41c7f35e53d85504e17015f2b4f8ed16f8"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/AL.gz",
+    "bytes": 391086,
+    "sha256": "19488f81f12c6a8b408673d5f0c0c8bc6de2625138e19a73e36081b3a0e72bc6"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/AR.gz",
+    "bytes": 282974,
+    "sha256": "3590f14e188be0e8e0a09ee030552f698db51a47179578f36eec6d7e5befb680"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/AZ.gz",
+    "bytes": 164137,
+    "sha256": "7734c342258ad40e562e2a3983610ba3f7a7b227d4dd971347226113fba3c5c5"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/CA.gz",
+    "bytes": 525631,
+    "sha256": "153e5d30d9ced623cf4af14dddf447ec3d187b208d262260052a7344aed70c40"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/CO.gz",
+    "bytes": 196882,
+    "sha256": "d8541239abfb4104ce97d57b8dac250430a9d8910cf939757064ef8a79819898"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/CT.gz",
+    "bytes": 96558,
+    "sha256": "95241b3967303390e23ce0b78bcd70fe45cb9e1ec80474b462806b9536475256"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/DC.gz",
+    "bytes": 1984,
+    "sha256": "35563ad2c7988c5d8e8723e27dc88993e2a8374be27fa4564a1c30807f0d6b96"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/DE.gz",
+    "bytes": 31786,
+    "sha256": "3b9dbada4c01e5ea22f029e59a68503c23f3c1edb04a79f2f93bb64de250a399"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/FL.gz",
+    "bytes": 387782,
+    "sha256": "66c84dd0385c9137500eab616c756cb23d5012ea3ff35352ed1a296f3ad757ff"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/GA.gz",
+    "bytes": 505954,
+    "sha256": "433de2b899b098e5b2a8dcb235ff61b8dc7ff6ad72ac58c431a5a48364ecd64b"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/HI.gz",
+    "bytes": 20852,
+    "sha256": "112668560fc3d6e4584a2a2f7b770f84604a904e291ae1f02f8344d479f68572"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/IA.gz",
+    "bytes": 387852,
+    "sha256": "93c435847f872bd3508c6b481f396c87aead2c4cfd84d62d06eca171f0beefd5"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/ID.gz",
+    "bytes": 131026,
+    "sha256": "f30c5a302975c0de7a9d20508c047dd684194d5c1e3ebe19f4b58fa4fd26e1c6"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/IL.gz",
+    "bytes": 509741,
+    "sha256": "d62e9ffed541b9507eea07d7ea542ceed816ccc53445f1665e688d21181ee638"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/IN.gz",
+    "bytes": 430093,
+    "sha256": "b0ca488bbff618e756a161d8b5b6bad956b60a2c1e85fb7832d22259267c349e"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/KS.gz",
+    "bytes": 284691,
+    "sha256": "bed4e246add8db224f529f95fee1f347cf1ad2e787a3f0d0e007c65ebb49c67d"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/KY.gz",
+    "bytes": 329435,
+    "sha256": "ddc796eb79b81c094fc6208523a05506aa2a2786ef4624ee9eb5593955aa5b85"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/LA.gz",
+    "bytes": 229142,
+    "sha256": "8bee1ac2ce6e33a41854265459170c11710742e4bdfde9e71bde34fea092b41e"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/MA.gz",
+    "bytes": 152031,
+    "sha256": "075f4ef8024a0a35f64a09b7da27f6b7d17836254e932b27984f1440f8e46148"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/MD.gz",
+    "bytes": 136320,
+    "sha256": "2b9f8f595262ba06a1915019162856b555869486e5d81ac4eaaebbf091721cb8"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/ME.gz",
+    "bytes": 132407,
+    "sha256": "b4fa69f00419afa1d6b5285590cd8f017817114f028405c84a5d1f2683f8db7e"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/MI.gz",
+    "bytes": 558546,
+    "sha256": "e3ebe5670d9c098bc8e7b02ba639a362eb2c96b0c4365c22982a1509c66bb9bf"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/MN.gz",
+    "bytes": 453390,
+    "sha256": "7f0b25213612c3e62fc6dabef7f1feece8520767040d3b4bfeeeb56b36755782"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/MO.gz",
+    "bytes": 495636,
+    "sha256": "6b6eaebf4ef322eeceedc56e8975d4676124671dcfbc0c16e1e9090bcc21bd9b"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/MS.gz",
+    "bytes": 292184,
+    "sha256": "9f936084b8b070689e12e2e36cb310e1a52045bf3fac72445bef512c5ef12e56"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/workers/MT.gz",
+    "bytes": 134257,
+    "sha256": "fdaade2f0b113142910ac947e28707eae5514f9050fad15ad8c682afc19d070b"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "data/workers/NC.gz",
+    "bytes": 519212,
+    "sha256": "8ecb1551ece227cf8d758c1ff84dcb2afe0f37c9902df8d9ed9375a41f519075"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "data/workers/ND.gz",
+    "bytes": 131277,
+    "sha256": "6dc21fe8baac7d52c9e16c85ef32240e5199a1cbb169d3cbbf4308d2d0b748e8"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "data/workers/NE.gz",
+    "bytes": 200938,
+    "sha256": "31306b86c84f0288df9f8fbc34d4898b24e157588ab43d7d0b5e2e4225e3e25b"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "data/workers/NH.gz",
+    "bytes": 89671,
+    "sha256": "88d977b82f8faa5ef74fc47b953ca57a4917dd7211084e2fc84ed4054495b361"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "data/workers/NJ.gz",
+    "bytes": 135909,
+    "sha256": "582dfbd35471c89e63e9a876178ec039d00ff37d04ab45ec515e0e77c4f7e737"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "data/workers/NM.gz",
+    "bytes": 120259,
+    "sha256": "d0b7f7059136c6bd51c8a4f3d39e32c0f75cc80fc1334c4e2c755b2306ceed82"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "data/workers/NV.gz",
+    "bytes": 51910,
+    "sha256": "e6cf75f4bf3e23bf4b641a6b4aca4e5340018393903535a0a36c55ab422a9d9c"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "data/workers/NY.gz",
+    "bytes": 557516,
+    "sha256": "e54db8a13c8c3252e10fbb2e54ac1f5d2ac5314b5d2caccfaa49c79699e8d4d2"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "data/workers/OH.gz",
+    "bytes": 569688,
+    "sha256": "46ebe4e9d5f3ae920bd0326fe9494009b6ba1b12a67d60f66cd1996122ab41d2"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "data/workers/OK.gz",
+    "bytes": 321992,
+    "sha256": "d7de4dbd91d7dcef16fafeb5722fca4bc780ba4a9d017fe62c1f14157b376857"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "data/workers/OR.gz",
+    "bytes": 177947,
+    "sha256": "99d3241d64cba974197bcab1dcabe734c8a019303929e57b80d21813d1159509"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "data/workers/PA.gz",
+    "bytes": 576497,
+    "sha256": "f828966c7753d119bd7fae609dc070dc9a07741dea0fe96979312abdea00a8b3"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "data/workers/RI.gz",
+    "bytes": 24689,
+    "sha256": "bba90f7ebcf88aa043551dcee272dfbd212b2159c336db2166724ae8a4af7cb5"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "data/workers/SC.gz",
+    "bytes": 299788,
+    "sha256": "bea211b66acebb4033d029c135b244c1efc072703eed20e2a8263b2a882c3477"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "data/workers/SD.gz",
+    "bytes": 142003,
+    "sha256": "6accb190bc5ee8329d2db7b54b55bdb674c73cdf0e254b41cc1f5fc99cf591f0"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "data/workers/TN.gz",
+    "bytes": 428443,
+    "sha256": "9d243bd5bfee027098058f379bc33d9e0cf3fc162543bf50e612508e85639cc5"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "data/workers/TX.gz",
+    "bytes": 913491,
+    "sha256": "875c8e68a9950470c13e1506fb44d9ec7d07f6da9d551d56529fe069a85e1f33"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "data/workers/UT.gz",
+    "bytes": 78182,
+    "sha256": "bd39eeaa1400d0327c426e5a810c79c86ca4322cc8480d169d957b0cf4a147d7"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "data/workers/VA.gz",
+    "bytes": 365627,
+    "sha256": "44b0c403e4cfa022f2cda49b6da6ec529d4b93d1b517022395573a148956eb0d"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "data/workers/VT.gz",
+    "bytes": 79824,
+    "sha256": "76912b24a2df4633d7b2cbc9b40bcbc59ffdbf97060ea934412ced34dd76d27f"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "data/workers/WA.gz",
+    "bytes": 254042,
+    "sha256": "753589f5317363e393d3940e636a5c249096f8035085f0b394574d1c18605d55"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "data/workers/WI.gz",
+    "bytes": 472252,
+    "sha256": "d68e4708ca79bba9fe1cd4476f778b5d694bad1abe224125b7fe0a10d5c8f5ba"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "data/workers/WV.gz",
+    "bytes": 167898,
+    "sha256": "562e1384a175147cf63838efb6184770ab57a4454dfc422cda9e277c64554e41"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "data/workers/WY.gz",
+    "bytes": 62344,
+    "sha256": "2d0c3e4efd246904f63543c6ffbabc53fb8c43043f432ef8cd21b86d6b441420"
+  },
+  {
+    "archive": "Datasets-02.zip",
+    "original_path": "future-coverage.csv",
+    "bytes": 15681,
+    "sha256": "9dee56542ea47fd798dceac1050dade4e38e3917ae27a6108b92e76b1a39295b"
+  }
+]
